@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "strawberry_gen"
+version = "1.0.0"
+name = "Strawberry Gen"
+tagline = "Procedural cut-open strawberries with Geometry Nodes and shaders"
+maintainer = "Local build <strawberry-gen@localhost>"
+type = "add-on"
+
+tags = ["Geometry Nodes", "Material", "Mesh"]
+
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Local build"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "*.zip", "*.blend1"]

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://konsi2.github.io/strawberry-like-claude/fruit_spec.schema.json",
+  "title": "FruitSpec — процедурная спецификация фрукта",
+  "description": "Общая схема параметров для веб-движка Fruit Studio и Blender-аддона Strawberry Gen.",
+  "type": "object",
+  "required": ["kind", "seed", "viewMode"],
+  "properties": {
+    "kind": { "enum": ["strawberry", "watermelon"] },
+    "seed": { "type": "integer", "minimum": 0, "maximum": 999999 },
+    "height": { "type": "number", "minimum": 1.5, "maximum": 3.0 },
+    "width": { "type": "number", "minimum": 1.0, "maximum": 2.5 },
+    "depthRatio": { "type": "number", "minimum": 0.7, "maximum": 1.2 },
+    "shoulder": { "type": "number", "minimum": 0, "maximum": 1 },
+    "taper": { "type": "number", "minimum": 0, "maximum": 1 },
+    "asymmetry": { "type": "number", "minimum": 0, "maximum": 0.12 },
+    "bendX": { "type": "number", "minimum": -0.25, "maximum": 0.25 },
+    "bendY": { "type": "number", "minimum": -0.2, "maximum": 0.2 },
+    "ribs": { "type": "number", "minimum": 0, "maximum": 1 },
+    "ripeness": { "type": "number", "minimum": 0, "maximum": 1 },
+    "seedCount": { "type": "integer", "minimum": 0, "maximum": 1000 },
+    "seedSize": { "type": "number", "minimum": 0.5, "maximum": 1.6 },
+    "dimpleDepth": { "type": "number", "minimum": 0, "maximum": 0.08 },
+    "dimpleRadius": { "type": "number", "minimum": 0.02, "maximum": 0.12 },
+    "calyxSize": { "type": "number", "minimum": 0.3, "maximum": 1.6 },
+    "calyxLeaves": { "type": "integer", "minimum": 2, "maximum": 16 },
+    "fiberDensity": { "type": "number", "minimum": 0, "maximum": 1 },
+    "fiberSpread": { "type": "number", "minimum": 0, "maximum": 1 },
+    "coreSize": { "type": "number", "minimum": 0.05, "maximum": 0.5 },
+    "cavitySize": { "type": "number", "minimum": 0, "maximum": 1 },
+    "rindThickness": { "type": "number", "minimum": 0.02, "maximum": 0.4 },
+    "stripeWidth": { "type": "number", "minimum": 0, "maximum": 1 },
+    "stripeCount": { "type": "integer", "minimum": 3, "maximum": 16 },
+    "variation": { "type": "integer", "minimum": 0 },
+    "viewMode": { "enum": ["whole", "cut", "xray", "layers", "cells", "graph"] },
+    "cellDetail": { "enum": ["off", "shader", "cut", "closeup"] },
+    "graphMode": { "enum": ["balanced", "deep"] },
+    "cutPos": { "type": "number", "minimum": -1, "maximum": 1 },
+    "layers": {
+      "type": "object",
+      "properties": {
+        "skin": { "type": "boolean" },
+        "flesh": { "type": "boolean" },
+        "seeds": { "type": "boolean" },
+        "fibers": { "type": "boolean" },
+        "core": { "type": "boolean" },
+        "calyx": { "type": "boolean" }
+      }
+    }
+  }
+}

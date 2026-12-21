@@ -1,0 +1,11 @@
+node_modules/
+web/node_modules/
+web/dist/
+web/server/node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.blend1
+data/output/
+.DS_Store
