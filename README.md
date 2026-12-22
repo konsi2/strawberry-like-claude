@@ -19,7 +19,7 @@ npm run dev      # http://localhost:5173
 npm run build    # production-сборка в web/dist
 ```
 
-Сайт полностью работает в браузере: никакого сервера для генерации не требуется. Публикация — GitHub Actions → GitHub Pages (`.github/workflows/deploy.yml`).
+Сайт полностью работает в браузере: никакого сервера для генерации не требуется. Публикация — ветка `gh-pages` (содержимое `web/dist`) → GitHub Pages.
 
 ### Что умеет сайт
 
@@ -76,7 +76,7 @@ strawberry/
 ├── renders/hero_final.png       # Cycles-рендер
 ├── strawberry_scene.blend       # сцена Blender
 ├── dist/strawberry_gen-1.0.0.zip
-└── .github/workflows/deploy.yml
+└── (онлайн-сборка — ветка gh-pages)
 ```
 
 ## Blender-аддон и скрипты
